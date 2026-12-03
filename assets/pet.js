@@ -13,7 +13,7 @@
   var SPRITE_FACES_RIGHT = false; // GIFs face LEFT (normalized at export)
   var SPRITES = {
     /* movement set */
-    fly:     { src: "assets/charizard/charizard_fly.gif",     w: 94 },
+    fly:     { src: "assets/charizard/charizard_fly.gif",     w: 110.15 },
     hover:   { src: "assets/charizard/charizard_hover.gif",   w: 84 },
     walk:    { src: "assets/charizard/charizard_walk.gif",    w: 93 },
     flap:    { src: "assets/charizard/charizard_flap.gif",    w: 92 },
