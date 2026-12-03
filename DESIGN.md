@@ -164,7 +164,7 @@ The owned idea is one line: **a signal at rest is a straight line at the bottom 
 
 The previous build painted a fixed graticule field behind everything. **The owner removed it.** `body::before` and the four `--grat` data URIs are gone, and with them the `grid-minor` / `grid-major` colors, which were never custom properties — they were literal strokes inside those URIs. The 9px module and the ground line stayed. The world lost its wallpaper and kept its geometry, and it reads quieter for it.
 
-One device, repeated, is the handwriting: **the measurement strip / readout cell / leader tick family** appears on `work.html`: in the KPST and ICLab entries, on four project rows and once in DocsHunt. Density is deliberately uneven — Publications is the dense passage, News and Recognition are the reader's breath — because a real record is not uniformly interesting, and two places break the grammar on purpose with no caption.
+One device, repeated, is the handwriting: **the measurement strip / readout cell / leader tick family** appears on `work.html`: in the KPST and ICLab entries, on four project rows and once in DocsHunt. Density is deliberately uneven — Publications is the dense passage, News, Academic service and Recognition are the reader's breath — because a real record is not uniformly interesting, and two places break the grammar on purpose with no caption.
 
 **Key Characteristics:**
 
@@ -265,7 +265,7 @@ The thesis caps at 40ch (dropped at ≤520px), entry descriptions at 70ch, contr
 
 **The Width-Not-Weight Rule.** Emphasis in headings comes from the width axis (112 / 118 / 125) at a constant 640 weight. Reaching for a heavier weight or a second family to make something louder is off-system.
 
-**The Plain-Heading Rule.** Section headings are plain — News, Work, Publications, Recognition and Beyond research on the home page, Work and Projects on `work.html` — by the owner's decision of 2026-09-08; the home list is as he set it on 2026-11-26. Spans live in the rail ticks; counts and spans never go in a heading, and never as a slogan.
+**The Plain-Heading Rule.** Section headings are plain — News, Work, Publications, Academic service, Recognition and Beyond research on the home page, Work and Projects on `work.html` — by the owner's decision of 2026-09-08; the home list is as he set it on 2026-11-26, with Academic service added at his request on 2026-12-03. Spans live in the rail ticks; counts and spans never go in a heading, and never as a slogan.
 
 ## Layout
 
@@ -375,9 +375,9 @@ The Work entry lives on `work.html`, workplace first. Its `.entry-head` is the s
 
 Not a card. `18px 0`, 1px `--line-2` top rule. A head line of title + role + right-pushed mono year, a 74ch description, then a foot of readout cells, chips and artifact links. **A readout cell appears only where a real measured number exists**; four of six rows have one, and that unevenness is the design. On the home page the same row carries Work as an index: head line and one first-person sentence, two lines at most on a laptop, that works in a result where `work.html` states one, with no link on any row and no foot. The single HSN Academy row under "Beyond research" is the same row. The way into the detail is the one Details key in the band's heading row. Readout cells, chips and repository links live on `work.html`. The `← Back to the home page` link that closes Projects on `work.html` and the record on `publications.html` sits in its own `.row.after` under the dated axis so the last tick stays on the last dated row; below 520px it keeps its 24px line and takes its 44px target from an `::after` hit area, and so does the `← Home` link in `.page-head`.
 
-### Markers (News & Recognition)
+### Markers (News, Academic service & Recognition)
 
-Two bands on the home page, each in its own `.row` with its own `h2`, share one component: a bordered `--surface` ledger of rows, each `96px minmax(0,1fr)`, with the date first in `--font-data` at `.8125rem`, then the item with its name in `--ink` 600 and the rest in `--ink-soft`; rows divide on `--line-2`. **News** sits between the hero and Work: one `<li>` per item, newest first, the date as month and year, the paper title in quotation marks as the name; its rail carries a single tick while every item falls in one year. **Recognition** has four rows by the owner's decision of 2026-11-26 (six before), the year leading each, and its rail ticks read 2025 / 2018. No leaders, no fold: every item has its own row and its own date. The Toolkit plate that used to sit before Recognition was removed on the same day, with its CSS.
+Three bands on the home page, each in its own `.row` with its own `h2`, share one component: a bordered `--surface` ledger of rows, each `96px minmax(0,1fr)`, with the date first in `--font-data` at `.8125rem`, then the item with its name in `--ink` 600 and the rest in `--ink-soft`; rows divide on `--line-2`. **News** sits between the hero and Work: one `<li>` per item, newest first, the date as month and year, the paper title in quotation marks as the name; its rail carries a single tick while every item falls in one year. **Academic service** sits between Publications and Recognition, added on 2026-12-03: one `<li>` per role, the year leading, the venue as the name and the role after it. It has one row (ACM IMWUT, reviewer, 2026) and its rail carries a single tick. **Recognition** has four rows by the owner's decision of 2026-11-26 (six before), the year leading each, and its rail ticks read 2025 / 2018. No leaders, no fold: every item has its own row and its own date. The Toolkit plate that used to sit before Recognition was removed on the same day, with its CSS.
 
 ### Chip / artifact link
 

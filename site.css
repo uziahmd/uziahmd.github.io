@@ -376,7 +376,7 @@ section h2+.entry{margin-top:9px}
 .readout-cell .l{font-size:.8125rem;color:var(--ink-soft)}
 
 /* ============================================================
-   NEWS, RECOGNITION — the date leads each row
+   NEWS, ACADEMIC SERVICE, RECOGNITION — the date leads each row
    ============================================================ */
 .markers{list-style:none;border:1px solid var(--line-strong);background:var(--surface)}
 .markers li{display:grid;grid-template-columns:96px minmax(0,1fr);gap:18px;align-items:baseline;padding:13px 18px;border-top:1px solid var(--line-2)}
