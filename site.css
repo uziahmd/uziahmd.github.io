@@ -212,7 +212,7 @@ section h2{font-size:1.45rem;color:var(--ink);margin-bottom:18px}
   content:"";position:absolute;left:var(--run);right:0;top:8px;height:2px;background:var(--sig);
 }
 
-/* One column of text beside the portrait: the thesis, what he is doing now, one affiliation line. The two keys run under both. */
+/* One column of text beside the portrait: the thesis and one affiliation line. The two keys run under both. */
 .hero-body{
   display:grid;grid-template-columns:108px minmax(0,1fr);
   grid-template-areas:"pic text" "cta cta";
@@ -228,7 +228,6 @@ section h2{font-size:1.45rem;color:var(--ink);margin-bottom:18px}
   font-size:clamp(1.2rem,2vw,1.5rem);line-height:1.5;color:var(--ink-soft);
   max-width:40ch;font-weight:400;text-wrap:pretty;
 }
-.hero-lead{margin-top:12px;color:var(--ink);text-wrap:pretty}
 .annot{margin-top:6px;font-size:.8125rem;color:var(--ink-soft);letter-spacing:.01em}
 
 .cta-row{grid-area:cta;display:flex;flex-wrap:wrap;gap:11px;align-items:center;margin-top:9px}
