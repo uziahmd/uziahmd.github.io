@@ -453,9 +453,9 @@ footer.plate-wrap{padding-bottom:150px} /* his walking lane stays clear */
   .brand{font-size:.8125rem}
   .markers li{grid-template-columns:84px minmax(0,1fr);gap:12px}
   .tlink,.chip{min-height:44px}
-  /* a lone text link (the back link that closes a band, the way home on a detail page): keep its underline under the text and give it the 44px target with a hit area instead */
-  .row.after .tlink,.page-head .tlink{min-height:24px;position:relative}
-  .row.after .tlink::after,.page-head .tlink::after{content:"";position:absolute;inset:-12px -6px}
+  /* a lone text link (the back link that closes a band, the way home on a detail page, the link that ends a News item): keep its underline under the text and give it the 44px target with a hit area instead */
+  .row.after .tlink,.page-head .tlink,.markers .tlink{min-height:24px;position:relative}
+  .row.after .tlink::after,.page-head .tlink::after,.markers .tlink::after{content:"";position:absolute;inset:-12px -6px}
   .key.sm{min-height:44px}
   .pub-art{gap:6px 18px}
 }
