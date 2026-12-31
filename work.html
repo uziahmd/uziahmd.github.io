@@ -59,7 +59,7 @@ try{var _t=localStorage.getItem("theme");if(_t)document.documentElement.setAttri
           <div class="entry-head">
             <h3>KPST (Korea Platform Service Technology)</h3><span class="l-role">AI Researcher</span><span class="l-year">Feb 2026 — Present</span>
           </div>
-          <p class="entry-role">At KPST I work on video AI for security and factory-safety cameras: a streaming vision-language model for industrial hazard detection, real-time CCTV security alarms and fine-tuned vision-language models. I also built and delivered a drone fault-diagnosis app for ETRI. Other work covered model serving, continual-learning detectors and an edge-AI design.</p>
+          <p class="entry-role">At KPST I work on video AI for security and factory-safety cameras: a streaming vision-language model for industrial hazard detection, real-time CCTV security alarms and fine-tuned vision-language models. I also built and delivered a drone fault-diagnosis app for ETRI. Other work covered model serving, continual-learning detectors and an edge-AI design. I have also worked on QML Engine, an open-source AI serving engine, since the project started, and I am now porting it to older GPU architectures.</p>
 
           <div class="block" id="kpst-streaming">
             <div class="tracks"><div class="track"><h4>Infinite-Memory Streaming VLM for Industrial Hazard Detection</h4></div></div>
@@ -107,6 +107,17 @@ try{var _t=localStorage.getItem("theme");if(_t)document.documentElement.setAttri
               <li>The robot-cell adapter reached hazard F1 <strong>0.853</strong> on 3,002 test clips from 10 held-out videos of the training camera, against 0.507 for flagging every clip.</li>
               <li>A frame-difference label audit, with every flip reviewed by hand, corrected the labels on <strong>6,885</strong> robot-cell frames (about 3%).</li>
             </ul>
+          </div>
+
+          <!-- The project in hand: the same id as its row in the "Currently working on" band of index.html. -->
+          <div class="block" id="kpst-qml">
+            <div class="tracks"><div class="track"><h4>QML Engine: An Open-Source AI Serving Engine in C++17 and CUDA</h4><span class="note">active project</span></div></div>
+            <p class="entry-role">I have worked on QML Engine since the project started, and it is what I work on now. I worked on its mixture-of-experts offloading and the basic algorithm behind it. I now port the engine to more GPU architectures, with CUDA kernels written for each, so that it runs on older machines and not only the latest: sm_90 and others are done, and I am currently on sm_61, the NVIDIA TITAN Xp.</p>
+            <p class="entry-desc">QML Engine serves language, vision-language, vision-language-action and generation models behind an OpenAI-compatible API, and keeps each conversation on the server so that it continues after a restart. The offloading lets a model larger than the GPU run on it. A mixture-of-experts model uses only a few of its experts for each token, 8 of the 256 in a layer of Qwen4-35B-A3B, so the engine keeps the recently used experts in a cache in GPU memory, replacing the least recently used first, and leaves the rest in host RAM or on the SSD. The TITAN Xp is a 12 GB card from 2017 without tensor cores, which the kernels for newer GPUs rely on.</p>
+            <div class="entry-links">
+              <a class="tlink" href="https://qml.kpst.co.kr" target="_blank" rel="noopener">qml.kpst.co.kr <span class="arw" aria-hidden="true">↗</span><span class="sr"> (opens in new tab)</span></a>
+              <a class="tlink" href="https://github.com/KPST-LAB/Qml-engine" target="_blank" rel="noopener">github · KPST-LAB/Qml-engine <span class="arw" aria-hidden="true">↗</span><span class="sr"> (opens in new tab)</span></a>
+            </div>
           </div>
         </article>
 

@@ -83,6 +83,28 @@ try{var _t=localStorage.getItem("theme");if(_t)document.documentElement.setAttri
     </div>
   </section>
 
+  <!-- CURRENTLY WORKING ON — one row for the project in hand. Its block in the KPST entry of
+       work.html has the same id, and the Details key links to it: change the two together, and
+       keep both in step with the résumé bullet. When the work is finished, take this band out
+       and drop the "active project" note beside the block's heading. -->
+  <section id="now">
+    <div class="row">
+      <div class="axis-cell" aria-hidden="true"><span class="t0">2026</span></div>
+      <div>
+        <div class="band-head">
+          <h2>Currently working on</h2>
+          <a class="key sm" href="work.html#kpst-qml">Details<span class="sr">: QML Engine in full</span><span class="arw" aria-hidden="true">→</span></a>
+        </div>
+        <ul class="ledger" role="list">
+          <li id="kpst-qml">
+            <div class="l-head"><h3>QML Engine</h3><span class="l-role">KPST · open-source AI serving engine</span><span class="l-year">2026 — Present</span></div>
+            <p>QML Engine is an open-source AI serving engine in C++17 and CUDA that I have worked on at KPST since the project started. I worked on its mixture-of-experts offloading across GPU memory, host RAM and NVMe SSD, and I now port it to more GPU architectures, older ones included: sm_90 and others are done, and I am on sm_61, the NVIDIA TITAN Xp.</p>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
   <!-- WORK -->
   <section id="work">
     <div class="row">
@@ -95,7 +117,7 @@ try{var _t=localStorage.getItem("theme");if(_t)document.documentElement.setAttri
         <ul class="ledger" role="list">
           <li id="work-kpst">
             <div class="l-head"><h3>KPST</h3><span class="l-role">AI Researcher</span><span class="l-year">Feb 2026 — Present</span></div>
-            <p>I build video AI for security and factory-safety cameras, and I built a drone fault-diagnosis app that I delivered to ETRI in August 2026.</p>
+            <p>I build video AI for security and factory-safety cameras and work on QML Engine, an AI serving engine, and I built a drone fault-diagnosis app that I delivered to ETRI in August 2026.</p>
           </li>
           <li id="work-kd">
             <div class="l-head"><h3>Knowledge &amp; Democracy Lab, KAIST</h3><span class="l-role">Undergraduate Researcher</span><span class="l-year">Aug 2025 — Feb 2026</span></div>
