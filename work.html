@@ -4,13 +4,13 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>Uzair Ahmed — Work and projects</title>
-<meta name="description" content="Uzair Ahmed&#x27;s work and projects in full: video AI for security and factory-safety cameras at KPST, a drone fault-diagnosis app delivered to ETRI, LLM and mobile-sensing research at KAIST, document automation, and six projects." />
+<meta name="description" content="Uzair Ahmed&#x27;s work and projects in full: QML Engine, an open-source AI serving engine, and video AI for security and factory-safety cameras at KPST; a drone fault-diagnosis app delivered to ETRI; LLM and mobile-sensing research at KAIST; document automation; and six projects." />
 <meta name="author" content="Uzair Ahmed" />
 
 <!-- Open Graph -->
 <meta property="og:type" content="website" />
 <meta property="og:title" content="Uzair Ahmed — Work and projects" />
-<meta property="og:description" content="Uzair Ahmed&#x27;s work and projects in full: video AI for security and factory-safety cameras at KPST, a drone fault-diagnosis app delivered to ETRI, LLM and mobile-sensing research at KAIST, document automation, and six projects." />
+<meta property="og:description" content="Uzair Ahmed&#x27;s work and projects in full: QML Engine, an open-source AI serving engine, and video AI for security and factory-safety cameras at KPST; a drone fault-diagnosis app delivered to ETRI; LLM and mobile-sensing research at KAIST; document automation; and six projects." />
 <meta property="og:url" content="https://uziahmd.github.io/work.html" />
 <meta property="og:image" content="https://uziahmd.github.io/uzi_img.jpeg" />
 
@@ -110,17 +110,17 @@ try{var _t=localStorage.getItem("theme");if(_t)document.documentElement.setAttri
           </div>
 
           <!-- The project in hand: the same id as its row in the "Currently working on" band of index.html.
-               The findings here state his own work on the engine, not measurements. -->
+               Two paragraphs, in this order: what the engine is for and how it works, then what it is;
+               the findings state his own work on the engine, not measurements. -->
           <div class="block" id="kpst-qml">
             <div class="tracks"><div class="track"><h4>QML Engine: An Open-Source AI Serving Engine in C++17 and CUDA</h4><span class="note">active project</span></div></div>
-            <p class="entry-role">QML Engine is a stateful, multimodal AI serving engine. It keeps each session's state on the server, handles very long contexts, and serves many tenants at once, each isolated and under its own policies. It runs language, vision-language and vision-language-action models on CUDA kernels written for each GPU generation it supports, and it is built to be fast, reliable and robust. I am now porting it to older GPUs, so that it runs on many different machines and not only the latest.</p>
-            <p class="entry-desc">Long conversations outgrow the context window, and large models outgrow the GPU. QML Engine is built to handle both: a chat can bring back the old turns that a new question needs, and a model larger than the GPU's memory can still run. In the project's own December 2026 test, Qwen4-35B-A3B at Q8_0, a mixture-of-experts (MoE) model whose experts alone take about 35 GB, ran on a 24 GB RTX 4090 with those experts in host RAM.</p>
-            <p class="entry-desc">A chat is stored as its token log and KV cache, so it continues after a restart, and a client of the OpenAI-compatible API can send just a session ID and the new message. Each supported GPU generation has its own device library, written for its tensor-core instructions: mma.sync on Ampere and Ada, WGMMA on Hopper, tcgen05 on Blackwell.</p>
+            <p class="entry-role">Long conversations outgrow the context window, and large models outgrow the GPU. With QML Engine, a chat can bring back the old turns that a new question needs, and a model larger than the GPU's memory can still run efficiently. We store a chat as its token log and KV cache, so it continues after a restart, and a client of the OpenAI-compatible API can send just a session ID and the new message. Each supported GPU generation has its own device library, written for its tensor-core instructions: mma.sync on Ampere and Ada, WGMMA on Hopper, tcgen05 on Blackwell.</p>
+            <p class="entry-desc">QML Engine is a stateful, multimodal AI serving engine. It keeps each session's state on the server, handles very long contexts, and serves many tenants at once, each isolated and under its own policies. It runs language, vision-language and vision-language-action models on CUDA kernels written for each GPU generation it supports, and it is built to be fast, reliable and robust.</p>
             <ul class="findings" role="list">
-              <li>I worked on the <strong>MoE offloading</strong> and its core algorithm: the GPU caches the experts used most recently, and the rest wait in host RAM or on SSD.</li>
+              <li>I worked on the <strong>mixture-of-experts offloading</strong>, its core algorithm and expert prediction: the GPU caches the experts used most recently, the rest wait in host RAM or on SSD, and the experts the next layer is likely to need can be fetched ahead of time.</li>
               <li>I am porting the engine to more <strong>GPU generations</strong> with architecture-specific CUDA kernels: sm_90 (Hopper) and others are done, and I am now on sm_61 (Pascal, the NVIDIA TITAN Xp).</li>
               <li>I work on <strong>multi-GPU execution</strong>, which splits one model across several GPUs.</li>
-              <li>I have also worked on some of the other updates in the engine's release notes: new GPUs and devices, new models and weight formats, and inference speed.</li>
+              <li>I have also worked on making the engine <strong>run more models and run them faster</strong>, with support for new weight formats and devices.</li>
             </ul>
             <div class="entry-links">
               <a class="tlink" href="https://qml.kpst.co.kr" target="_blank" rel="noopener">qml.kpst.co.kr <span class="arw" aria-hidden="true">↗</span><span class="sr"> (opens in new tab)</span></a>
